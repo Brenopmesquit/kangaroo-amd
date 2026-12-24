@@ -183,7 +183,7 @@ confiaveis.
 -----------------------
 - scalar: motor de referencia herdado do StablePlus.
 - batch32: validado em GPU nos testes anteriores do projeto.
-- batch64: experimental. Passou no selftest_batch_gpu.py na RX 550 (gfx803) e
+- batch64: experimental. Passou no selftest_batch_gpu.py na RX 550 e
   num teste ponta a ponta sintetico pequeno (puzzle 33, 4096 cangurus). O teste
   ponta a ponta com carga cheia (524288 cangurus) e a medicao sustentada ainda
   dependem de execucao na GPU.
