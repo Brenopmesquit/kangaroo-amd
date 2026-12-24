@@ -1,4 +1,4 @@
-KANGAROO STABLEPLUS2 - RX 550 / OPENCL
+KANGAROO STABLEPLUS2 - OPENCL
 =====================================
 
 O StablePlus2 e uma evolucao experimental do StablePlus original. Ele preserva
