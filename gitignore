@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Checkpoints de busca (pickle, grandes e específicos de cada execução)
+*.bin
+*.bak
+
+# Resultados de benchmark/autotune gerados localmente
+gpu_lab_resultados.json
+kangaroo_autotune.json
