@@ -192,6 +192,8 @@ python kangaroo.py --puzzle 140 --pubkey 031f6a332d3c5c4f2de2378c012f429cd109ba0
 Diferente dos exemplos de teste acima, este é um puzzle grande de verdade (intervalo de 140 bits) — serve como referência de comando, não espere resolver em tempo prático (veja "Status de validação").
 
 
+
+
 ❤️ Apoie o projeto
 Se este projeto foi útil para você, considere fazer uma doação para ajudar no desenvolvimento.
 Sua contribuição ajuda a financiar testes, melhorias de desempenho, pesquisas e futuras otimizações.
